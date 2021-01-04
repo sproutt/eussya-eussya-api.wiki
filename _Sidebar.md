@@ -1,1 +1,2 @@
-[으쌰으쌰 회의록](https://github.com/sproutt/eussya-eussya-api/wiki/:book:-%EC%9C%BC%EC%8C%B0%EC%9C%BC%EC%8C%B0-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [으쌰으쌰 회의록](https://github.com/sproutt/eussya-eussya-api/wiki/:book:-%EC%9C%BC%EC%8C%B0%EC%9C%BC%EC%8C%B0-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [API 명세](https://github.com/sproutt/eussya-eussya-api/wiki/API-%EB%AA%85%EC%84%B8)
